@@ -1,0 +1,7 @@
+{
+  "name": "Gestor_Tareas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
